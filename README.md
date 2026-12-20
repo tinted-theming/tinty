@@ -416,8 +416,8 @@ hook = "source \"$TINTY_THEME_FILE_PATH\""
 supported-systems = ["base16", "base24"]
 
 [[items]]
-name = "base16-vim"
-path = "https://github.com/tinted-theming/base16-vim"
+name = "tinted-vim"
+path = "https://github.com/tinted-theming/tinted-vim"
 themes-dir = "colors"
 supported-systems = ["base16"]
 # Look at USAGE.md for more information on sourcing the generated file in vim
